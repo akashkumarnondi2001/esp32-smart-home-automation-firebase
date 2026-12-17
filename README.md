@@ -1,2 +1,2 @@
 # esp32-smart-home-automation-firebase
-An ESP32 IoT Home Automation firmware featuring Firebase Realtime Database control, Over-The-Air (OTA) firmware updates, EEPROM Wi-Fi provisioning, occupancy- &amp; weather-aware Smart Mode automation, and fire/rain safety alerts.
+An ESP32 IoT Home Automation firmware featuring Firebase Realtime Database control, Over-The-Air (OTA) firmware updates, EEPROM Wi-Fi provisioning, occupancy- &amp; weather-aware Smarxxt Mode automation, and fire/rain safety alerts.
